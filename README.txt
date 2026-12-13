@@ -1,0 +1,2 @@
+Chibi One MR Alpha 1
+Unzip in iPad Files. Upload all files in this folder to a static HTTPS host (for example GitHub Pages). Open the published URL in Quest Browser. Select Enter MR, or Enter VR if unsupported. Preview works in ordinary browsers with internet. Three.js loads from a CDN. Controller trigger pets within reach; grip holds and release drops. Original image backgrounds are retained. GIF animation depends on browser canvas behavior. No room mapping or hand tracking yet. Not tested on a physical headset. Keep the play area clear.
